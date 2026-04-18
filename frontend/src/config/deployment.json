@@ -1,0 +1,10 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "contracts": {
+    "MockUSDT": "0xc2571f509491DfEa24bEdF3F6b1eD5A87D41168A",
+    "TokenShop": "0xB89720DF2BbD2b8A6007d30b39BD59B4538a48D5",
+    "SimpleSwap": "0x5b3A11a13384cb60CadEf0EAe9c3B00d8146d7F3"
+  },
+  "deployedAt": "2026-04-18T10:43:37.625Z"
+}

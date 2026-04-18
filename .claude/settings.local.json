@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx hardhat:*)",
+      "Bash(node -e ':*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm list:*)",
+      "Bash(node gen_notes.js)",
+      "Bash(mkdir -p /tmp/docxgen)",
+      "Bash(npm init:*)",
+      "Bash(node -e ' *)",
+      "Bash(npm run *)",
+      "Bash(node gen_sepolia.js)",
+      "Bash(node gen_homework.js)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import json,sys; abi=json.load\\(sys.stdin\\); [print\\(f['name'],f.get\\('inputs',''\\)\\) for f in abi if f.get\\('type'\\)=='function']\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(aws sts *)",
+      "Bash(git -C /Users/zyh/Desktop/zuoye/TokenShop status)",
+      "mcp__aws-mcp__aws___call_aws",
+      "Bash(cat)",
+      "Bash(chmod 400 /Users/zyh/.ssh/token-shop-key.pem)",
+      "Bash(aws s3 *)",
+      "Bash(aws iam *)",
+      "Bash(aws ec2 *)"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+frontend/node_modules/
+contracts/node_modules/
+
+# 构建产物
+frontend/dist/
+
+# 环境变量（含私钥，绝不提交）
+.env
+contracts/.env
+frontend/.env
+
+# 编译缓存
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
+# 其他
+.DS_Store
+*.log
